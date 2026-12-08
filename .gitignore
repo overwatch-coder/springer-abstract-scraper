@@ -1,0 +1,21 @@
+# Python virtual environments & caches
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS / OS metadata
+.DS_Store
+
+# Temporary / partial checkpoint files
+*.part
+*.tmp
+*.tmp.xlsx
+
+# Local article exports & datasets
+*.csv
+*.xlsx
+*.xls
+*.ris
