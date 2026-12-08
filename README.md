@@ -2,7 +2,7 @@
 
 Modernized Springer Nature Link abstract fetcher (`1,000+` articles) + **bi-directional Zotero RIS (`CSV / XLSX ↔ RIS`) converter** preserving all bibliographic and custom fields.
 
-Originally inspired by `rohitdwivedula`'s `abstract_scrape.py` Gist, rebuilt for **2026 Springer Nature Link** HTML, batch DOI pre-fetching, Excel auto-repair, and Zotero compatibility.
+Originally inspired by [rohitdwivedula's Springer Abstract Scraper Gist (`abstract_scrape.py`)](https://gist.github.com/rohitdwivedula/83f3d20b1f30b5fa02eecc0ab9ec2abd), rebuilt for **2026 Springer Nature Link** HTML, batch DOI pre-fetching, Excel auto-repair, and Zotero compatibility.
 
 ## Features
 
@@ -86,3 +86,9 @@ python3 convert_ris.py zotero_export.ris zotero_papers.csv --both
 - **Order-independent**: CSV/Excel columns and RIS tags inside each record can appear in any order.
 - **Multi-platform headers**: Automatically recognizes column names from **Springer, Zotero CSV, Scopus, IEEE Xplore, Web of Science, and PubMed** (`Item Title` / `Title` / `Document Title` / `Article Title`, `Authors` / `Author`, `Publication Title` / `Source title` / `Journal`, `Abstract` / `Abstract Note`, `Item DOI` / `DOI`, `URL` / `Link` / `DOI Link`, `Keywords` / `Author Keywords` / `Tags`, etc.).
 - **Lossless custom columns**: Any custom columns in your spreadsheet (e.g., `Screening Decision`, `Reviewer Notes`, `Score`) are stored in Zotero's **Extra** field (`M2`) in `.ris` and restored back into their own columns when converting `.ris` → `.csv` / `.xlsx`.
+
+---
+
+## Attribution
+
+Originally based on the [Springer Abstract Scraper Gist by @rohitdwivedula](https://gist.github.com/rohitdwivedula/83f3d20b1f30b5fa02eecc0ab9ec2abd).
